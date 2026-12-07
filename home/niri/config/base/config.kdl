@@ -136,6 +136,14 @@ window-rule {
     variable-refresh-rate true
 }
 
+window-rule {
+    match app-id="conhost.exe" title="AffinityHook.exe"
+    max-width 0
+    max-height 0
+    tiled-state false
+    default-floating-position x=0 y=0 relative-to="bottom-left"
+}
+
 layer-rule {
     match namespace="^notifications"
     block-out-from "screen-capture"

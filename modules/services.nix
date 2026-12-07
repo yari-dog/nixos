@@ -4,6 +4,8 @@
   services.ratbagd.enable = true;
   services.irqbalance.enable = true;
   services.flatpak.enable = true;
+  services.power-profiles-daemon.enable = true;
+  services.upower.enable = true;
 
   services.blueman.enable = true;
   services.udev = {
