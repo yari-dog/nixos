@@ -14,6 +14,7 @@
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     wayland-pipewire-idle-inhibit.url = "github:rafaelrc7/wayland-pipewire-idle-inhibit";
     noctalia.url = "github:noctalia-dev/noctalia";
+    nixcord.url = "github:4evy/nixcord";
   };
   outputs =
     inputs@{
@@ -29,6 +30,7 @@
       nix-flatpak,
       wayland-pipewire-idle-inhibit,
       noctalia,
+      nixcord,
     }:
     {
       nixosConfigurations = (
@@ -47,6 +49,7 @@
             nix-flatpak
             wayland-pipewire-idle-inhibit
             noctalia
+            nixcord
             ;
         }
       );
