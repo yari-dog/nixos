@@ -1,6 +1,8 @@
 { inputs, pkgs, ... }:
 
 {
+  imports = [ inputs.nixcord.homeModules.nixcord ];
+
   programs.git = {
     enable = true;
     settings = {
@@ -24,21 +26,32 @@
     };
   };
 
-  programs.vesktop = {
+  # programs.vesktop = {
+  #   enable = true;
+  #
+  #   vencord.settings = {
+  #     autoUpdate = true;
+  #     autoUpdateNotification = true;
+  #     notifyAboutUpdates = true;
+  #
+  #     plugins = {
+  #       ClearURLs.enabled = true;
+  #       FixYoutubeEmbeds.enabled = true;
+  #       VolumeBooster.enabled = true;
+  #       AnonymiseFileNames.enabled = true;
+  #       YoutubeAdblock.enabled = true;
+  #       FakeNitro.enabled = true;
+  #     };
+  #   };
+  # };
+
+  programs.nixcord = {
     enable = true;
-
-    vencord.settings = {
-      autoUpdate = true;
-      autoUpdateNotification = true;
-      notifyAboutUpdates = true;
-
-      plugins = {
-        ClearURLs.enabled = true;
-        FixYoutubeEmbeds.enabled = true;
-        VolumeBooster.enabled = true;
-        AnonymiseFileNames.enabled = true;
-        YoutubeAdblock.enabled = true;
-        FakeNitro.enabled = true;
+    discord.enable = false;
+    discord.phoenix = {
+      enable = true;
+      sunbird = {
+        enable = true;
       };
     };
   };
@@ -66,6 +79,5 @@
     qpwgraph
     digikam
     obs-cmd
-    concord-tui
   ];
 }
