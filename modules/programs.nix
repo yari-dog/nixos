@@ -233,5 +233,6 @@
     imagemagick
     pulseaudio
     gparted
+    qimgv
   ];
 }
