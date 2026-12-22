@@ -234,5 +234,6 @@
     pulseaudio
     gparted
     qimgv
+    pkgsRocm.blender
   ];
 }

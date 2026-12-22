@@ -50,6 +50,7 @@
 
   # services.displayManager.lemurs.enable = true;
 
+  services.system-config-printer.enable = true;
   services.printing.enable = true;
   services.printing.drivers = [ pkgs.epson-escpr2 ];
   services.avahi = {
