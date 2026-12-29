@@ -235,5 +235,14 @@
     gparted
     qimgv
     pkgsRocm.blender
+
+    # pipeasio
+    wineasio
+    pipewire.jack
+    guitarix
+    neural-amp-modeler-lv2
+    chow-centaur
+    kapitonov-plugins-pack
+    proteus
   ];
 }

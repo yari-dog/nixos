@@ -29,6 +29,18 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
+    jack.enable = true;
+    wireplumber.enable = true;
+
+    # Global low-latency defaults
+    extraConfig.pipewire."92-low-latency" = {
+      "context.properties" = {
+        "default.clock.rate" = 48000; # Fixed rate avoids resampling latency
+        "default.clock.quantum" = 128; # ~5 ms latency at 48 kHz
+        "default.clock.min-quantum" = 32; # Allows top-tier interfaces to achieve ~1.5 ms
+        "default.clock.max-quantum" = 512;
+      };
+    };
   };
 
   services.tailscale.enable = true;
